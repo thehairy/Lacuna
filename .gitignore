@@ -1,0 +1,18 @@
+# Unreal generated
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+# macOS
+.DS_Store
+# IDE
+.vs/
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+*.sln
+*.suo
+# Claude Code local settings
+.claude/settings.local.json
